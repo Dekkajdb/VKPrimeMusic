@@ -1,0 +1,3 @@
+-keep class com.vkprime.music.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

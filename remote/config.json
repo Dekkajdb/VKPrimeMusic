@@ -1,0 +1,19 @@
+{
+  "update": {
+    "version_code": 10000,
+    "version_name": "1.0.0_prime",
+    "download_url": "https://t.me/vk_prime_music",
+    "changelog": [
+      "Первый релиз VK Prime Music на движке AndroidX Media3 (ExoPlayer).",
+      "Три полных визуальных движка: Material Design 3 (VK X 9.1), Fluent Glass и Минимализм.",
+      "Прослушивание музыки ВКонтакте без рекламы, 5-полосный эквалайзер, кроссфейд и офлайн-кэш.",
+      "Прямая интеграция обновлений и объявлений через Telegram-канал и GitHub."
+    ]
+  },
+  "announcement": {
+    "id": "welcome_announcement_1",
+    "enabled": false,
+    "text": "Добро пожаловать в официальный релиз VK Prime Music! Подписывайтесь на наш Telegram-канал, чтобы первыми получать обновления.",
+    "telegram_url": "https://t.me/vk_prime_music"
+  }
+}
