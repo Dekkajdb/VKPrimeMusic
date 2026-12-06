@@ -452,8 +452,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             _uiState.update {
                 it.copy(
                     isPublishingOwnerAction = false,
-                    ownerPublishStatus = messages.joinToString("
-")
+                    ownerPublishStatus = messages.joinToString("\n")
                 )
             }
         }
