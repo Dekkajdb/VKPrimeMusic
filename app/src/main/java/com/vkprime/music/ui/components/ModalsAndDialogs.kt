@@ -534,10 +534,8 @@ fun OwnerPanelSheet(
     var nextVersionName by remember { mutableStateOf("1.1.0_prime") }
     var changelogText by remember {
         mutableStateOf(
-            "• Улучшена стабильность аудиодвижка Media3.
-" +
-                "• Добавлены новые пресеты кастомизации и ускорена загрузка обложек.
-" +
+            "• Улучшена стабильность аудиодвижка Media3.\n" +
+                "• Добавлены новые пресеты кастомизации и ускорена загрузка обложек.\n" +
                 "• Прочие исправления и улучшения."
         )
     }
