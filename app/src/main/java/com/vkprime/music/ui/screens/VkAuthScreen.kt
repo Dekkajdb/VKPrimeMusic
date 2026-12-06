@@ -151,7 +151,7 @@ fun VkAuthScreen(
                 Button(
                     onClick = {
                         val cleaned = if (manualToken.contains("access_token=")) {
-                            Regex("access_token=([^&\s]+)").find(manualToken)?.groupValues?.getOrNull(1)
+                            Regex("access_token=([^&\\s]+)").find(manualToken)?.groupValues?.getOrNull(1)
                                 ?: manualToken
                         } else manualToken
                         if (cleaned.isNotBlank()) onTokenCaptured(cleaned.trim())

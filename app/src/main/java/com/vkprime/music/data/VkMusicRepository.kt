@@ -169,7 +169,8 @@ class VkMusicRepository {
     suspend fun getLyrics(token: String, lyricsId: Long): Result<String> {
         if (token.isBlank() || lyricsId <= 0L) {
             return Result.success(
-                "Текст песни недоступен для этого трека.\nВойдите в аккаунт ВКонтакте, чтобы загружать тексты песен напрямую из каталога VK."\n)
+                "Текст песни недоступен для этого трека.\n\nВойдите в аккаунт ВКонтакте, чтобы загружать тексты песен напрямую из каталога VK."
+            )
         }
         return callVkMethod(
             "audio.getLyrics",

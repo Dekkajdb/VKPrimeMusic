@@ -436,9 +436,8 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             if (alsoPostToTelegram && tgBotToken.isNotBlank() && tgChannelId.isNotBlank()) {
                 val tgText = buildString {
                     if (annObj.enabled) {
-                        append("<b>Объявление!</b>\n«${annObj.text}»
-
-")\n}
+                        append("<b>Объявление!</b>\n«${annObj.text}»\n\n")
+                    }
                     if (updateObj.versionCode > BuildConfig.VERSION_CODE) {
                         append("<b>Вышло обновление VK Prime ${updateObj.versionName}</b>\n")
                         updateObj.changelog.forEach { append("• $it\n") }
@@ -453,7 +452,8 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             _uiState.update {
                 it.copy(
                     isPublishingOwnerAction = false,
-                    ownerPublishStatus = messages.joinToString("\n")
+                    ownerPublishStatus = messages.joinToString("
+")
                 )
             }
         }
